@@ -4,18 +4,6 @@ const ledeLead = "Software engineer currently building high performance Go and g
 const ledeRest =
     "I work on distributed services, machine learning, full stack applications, and more.";
 
-function HeroLinks({ className = "" }: { className?: string }) {
-    return (
-        <div className={`hero-links ${className}`}>
-            <a href="#work">my work ↓</a>
-            <a href="/resume">résumé (pdf) ↗</a>
-            <a href="mailto:abdulazziz.ramy@gmail.com">
-                abdulazziz.ramy@gmail.com
-            </a>
-        </div>
-    );
-}
-
 function Lede() {
     return (
         <p className="lede">
@@ -58,23 +46,35 @@ export default function Hero() {
 
                     <div className="hero-desktop">
                         <div className="name-row">
-                            <h1 className="latin-name">
-                                <span className="kicker">
-                                    software engineer · nyc
-                                </span>
-                                <span className="satr" aria-hidden="true" />
-                                Ramy Abdulazziz
-                            </h1>
+                            <div className="hero-copy">
+                                <h1 className="latin-name">
+                                    <span className="satr" aria-hidden="true" />
+                                    Ramy Abdulazziz
+                                </h1>
+                                <div className="lede-block">
+                                    <Lede />
+                                    <div className="hero-cta">
+                                        <a
+                                            className="hero-btn hero-btn-fill"
+                                            href="/resume"
+                                        >
+                                            résumé
+                                        </a>
+                                        <a
+                                            className="hero-email"
+                                            href="mailto:abdulazziz.ramy@gmail.com"
+                                        >
+                                            email
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
                             <div className="display-col">
                                 <ArabicDisplay />
                                 <p className="arabic-full" lang="ar" dir="rtl">
                                     رامي عبدالعزيز
                                 </p>
                             </div>
-                        </div>
-                        <div className="lede-row">
-                            <Lede />
-                            <HeroLinks />
                         </div>
                         <Facts />
                     </div>
@@ -88,16 +88,11 @@ export default function Hero() {
                             <span>Ramy</span>
                             <span>Abdulazziz</span>
                         </h1>
-                        <div className="mobile-kicker-row">
-                            <p className="kicker kicker-flow">
-                                software engineer · nyc
-                            </p>
-                            <p className="arabic-full" lang="ar" dir="rtl">
-                                رامي عبدالعزيز
-                            </p>
-                        </div>
+                        <p className="arabic-full mobile-arabic" lang="ar" dir="rtl">
+                            رامي عبدالعزيز
+                        </p>
                         <Lede />
-                       <div className="hero-actions">
+                        <div className="hero-actions">
                             <a className="hero-btn hero-btn-fill" href="/resume">
                                 résumé ↗
                             </a>
