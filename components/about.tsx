@@ -8,13 +8,6 @@ export default function AboutSection({sectionIndex}: {sectionIndex: string}) {
                     عنّي
                 </span>
             </header>
-            <div className="about-lead">
-            <p>
-                    I&apos;m a software Engineer currently building high performance backend services with Go, gRPC and Protobuf. I graduated from Stony Brook University in May 2024 with a B.S. in
-                    Computer Science and Electrical Engineering. 
-                </p>
-              
-            </div>
             <div className="about-rest">
                 <p>
                     The Arabic on this page is my name,{" "}

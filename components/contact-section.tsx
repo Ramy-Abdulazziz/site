@@ -39,11 +39,7 @@ export default function ContactSection({sectionIndex}: {sectionIndex: string}) {
                         linkedin ↗
                     </a>
                 </li>
-                <li>
-                    <a href="/resume">résumé</a>
-                </li>
             </ul>
-            <p className="contact-place">based in NYC</p>
         </section>
     );
 }
