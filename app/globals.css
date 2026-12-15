@@ -600,12 +600,13 @@ html.signature-seen .signature-link {
     }
 
     .hero-desktop .arabic-display {
+        margin-bottom: 0;
         font-size: 330px;
         line-height: 1;
     }
 
     .hero-desktop .arabic-full {
-        margin-top: 72px;
+        margin-top: 56px;
         font-size: 20px;
     }
 
@@ -636,11 +637,18 @@ html.signature-seen .signature-link {
         line-height: 1;
     }
 
-    .hero-email {
+    .hero-email,
+    .hero-email:link,
+    .hero-email:visited,
+    .hero-email:active,
+    .hero-email:focus {
         color: var(--text-1);
         font-size: 16px;
         line-height: 1.2;
-        text-decoration: none;
+        text-decoration-line: underline;
+        text-decoration-color: currentColor;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
     }
 
     .hero-email:hover {
@@ -855,6 +863,9 @@ a.ledger-row:focus-visible .ledger-stack {
 
 .about-rest p {
     margin: 0;
+    text-align: left;
+    hyphens: manual;
+    -webkit-hyphens: manual;
 }
 
 .about-rest p + p {
@@ -945,7 +956,6 @@ main:has(.sections) ~ .colophon {
 }
 
 .row-body,
-.about-rest p,
 .colophon p {
     text-align: justify;
     hyphens: auto;
