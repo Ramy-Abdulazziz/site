@@ -1296,17 +1296,19 @@ a.ledger-row:focus-visible .ledger-stack {
         align-items: center;
         gap: 24px;
         margin-inline: 0;
-        padding: 8px 0;
+        padding: 16px 0;
     }
 
     .ledger-work .ledger-mark {
         flex: 0 0 148px;
         width: 148px;
+        align-self: baseline;
     }
 
     .ledger-work .ledger-title-block {
         flex: 0 0 560px;
         width: 560px;
+        align-self: baseline;
     }
 
     .ledger-work .row-company {
@@ -1315,8 +1317,14 @@ a.ledger-row:focus-visible .ledger-stack {
     }
 
     .ledger-work .row-role {
-        font-size: 20px;
-        line-height: 24px;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+    /* 19px line box: 16px padding on both sides still lands every row at 100px. */
+    .ledger-work .row-context {
+        line-height: 19px;
     }
 
     /* Longest tag at 13px mono measures 304px, so 280px still wraps. */
