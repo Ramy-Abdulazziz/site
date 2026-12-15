@@ -37,7 +37,7 @@ export default function ThemeToggle() {
 
     return (
         <div
-            className="font-mono text-meta-sm lowercase text-text-3 lg:text-meta"
+            className="theme-toggle"
             role="group"
             aria-label="Theme"
         >
