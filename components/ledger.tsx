@@ -1,7 +1,7 @@
 import type { LedgerRow } from "@/content/ledger";
 import RichText from "@/components/rich-text";
 
-function RowBody({ row }: { row: LedgerRow }) {
+function RowBody({ row, showBody }: { row: LedgerRow; showBody: boolean }) {
     return (
         <>
             <span className={row.mark ? "ledger-mark" : "ledger-mark is-empty"}>
@@ -9,14 +9,25 @@ function RowBody({ row }: { row: LedgerRow }) {
                 {row.mark}
             </span>
             <span className="ledger-title-block">
-                <span className="row-title">{row.title}</span>
+                {row.company ? (
+                    <>
+                        <span className="row-company">{row.company}</span>
+                        {row.role ? (
+                            <span className="row-role">{row.role}</span>
+                        ) : null}
+                    </>
+                ) : (
+                    <span className="row-title">{row.title}</span>
+                )}
                 {row.context ? (
                     <span className="row-context">{row.context}</span>
                 ) : null}
             </span>
-            <span className="row-body">
-                <RichText text={row.body} />
-            </span>
+            {showBody ? (
+                <span className="row-body">
+                    <RichText text={row.body} />
+                </span>
+            ) : null}
             <span className="ledger-stack">
                 {row.stack.map((line) => (
                     <span key={line}>{line}</span>
@@ -26,14 +37,20 @@ function RowBody({ row }: { row: LedgerRow }) {
     );
 }
 
-export default function Ledger({ rows }: { rows: LedgerRow[] }) {
+export default function Ledger({
+    rows,
+    variant = "default",
+}: {
+    rows: LedgerRow[];
+    variant?: "default" | "work";
+}) {
     return (
-        <div className="ledger">
-            {rows.map((row) =>
-                   <div key={row.id} className="ledger-row">
-                        <RowBody row={row} />
-                    </div>
-            )}
+        <div className={variant === "work" ? "ledger ledger-work" : "ledger"}>
+            {rows.map((row) => (
+                <div key={row.id} className="ledger-row">
+                    <RowBody row={row} showBody={variant !== "work"} />
+                </div>
+            ))}
         </div>
     );
 }

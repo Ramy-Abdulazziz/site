@@ -11,7 +11,7 @@ export default function WorkSection({sectionIndex}: {sectionIndex: string}) {
                 title="Work"
                 arabic="عمل"
             />
-            <Ledger rows={workRows} />
+            <Ledger rows={workRows} variant="work" />
         </section>
     );
 }

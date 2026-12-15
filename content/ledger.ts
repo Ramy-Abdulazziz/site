@@ -2,6 +2,9 @@ export type LedgerRow = {
     id: string;
     mark: string;
     title: string;
+    /** Work rows split the old "Company · Role" title onto two lines. */
+    company?: string;
+    role?: string;
     context?: string;
     body: string;
     stack: string[];
@@ -13,33 +16,42 @@ export const workRows: LedgerRow[] = [
     {
         id: "optimum",
         mark: "current",
-        context:"Subscription lifecycle and fault tolerant billing flows",
-        title: "Optimum · Software Engineer",
-        body:"",
+        company: "Optimum",
+        role: "Software Engineer",
+        title: "Optimum",
+        context: "Subscription lifecycle and fault tolerant billing flows",
+        body: "",
         // body: "Go, gRPC and Protobuf APIs behind a subscription model for **4M+ customers**; partner onboarding for Netflix and Starz; fault-tolerant billing flows; test coverage raised to **85%+** on key APIs.",
         stack: ["go · grpc · protobuf · redis · gcp"],
     },
     {
         id: "arabic-letters",
         mark: "",
+        company: "Research Foundation for SUNY",
+        role: "Software Engineer",
+        title: "Research Foundation for SUNY",
         context: "Computational linguistics Arabic feature perception model",
-        title: "Research Foundation for SUNY · Software Engineer",
         body: "",
         stack: ["python · node · ml · ordinal regression"],
     },
     {
         id: "hpe",
         mark: "",
-        context: "Storage and network test automation and bare metal provisioning with Ansible",
-        title: "Hewlett Packard Enterprise · Software Engineer",
+        company: "Hewlett Packard Enterprise",
+        role: "Software Engineer",
+        title: "Hewlett Packard Enterprise",
+        context:
+            "Storage and network test automation and bare metal provisioning with Ansible",
         body: "",
         stack: ["python · ansible · iscsi · linux"],
     },
     {
         id: "central",
         mark: "",
+        company: "Central Semiconductor",
+        role: "Software/Electrical Engineer",
+        title: "Central Semiconductor",
         context: "Semiconductor test benches and device characterization",
-        title: "Central Semiconductor · Software/Electrical Engineer",
         body: "",
         stack: ["lua · python · spice"],
     },
