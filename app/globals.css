@@ -111,8 +111,9 @@
         padding: 8px 16px;
         background: var(--bg);
         color: var(--text-1);
-        font-family: var(--font-plex-mono), ui-monospace, monospace;
-        font-size: 13px;
+        font-family: var(--font-plex-sans), sans-serif;
+        font-size: 14px;
+        line-height: 1.4;
         transform: translateY(-150%);
     }
 
@@ -233,8 +234,12 @@ html.signature-seen .signature-link {
 }
 
 .nav-link {
-    font-family: var(--font-plex-mono), ui-monospace, monospace;
-    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin-block: -6px;
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
     line-height: 1.4;
     color: var(--text-3);
     text-decoration: none;
@@ -262,9 +267,14 @@ html.signature-seen .signature-link {
 }
 
 .menu-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin-block: -6px;
     margin-inline-start: auto;
-    font-family: var(--font-plex-mono), ui-monospace, monospace;
-    font-size: 12px;
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
     letter-spacing: 0.04em;
     text-transform: lowercase;
     color: var(--text-3);
@@ -453,7 +463,7 @@ html.signature-seen .signature-link {
     margin: 24px 0 0;
     color: var(--text-3);
     font-family: var(--font-plex-mono), ui-monospace, monospace;
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.4;
 }
 
@@ -474,11 +484,14 @@ html.signature-seen .signature-link {
 }
 
 .hero-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
     border: 1px solid var(--line-strong);
-    padding: 10px 12px;
+    padding: 9px 12px;
     color: var(--text-1);
-    font-family: var(--font-plex-mono), ui-monospace, monospace;
-    font-size: 12px;
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
     line-height: 1;
     text-decoration: none;
 }
@@ -642,6 +655,9 @@ html.signature-seen .signature-link {
     .hero-email:visited,
     .hero-email:active,
     .hero-email:focus {
+        display: inline-flex;
+        align-items: center;
+        min-height: 32px;
         color: var(--text-1);
         font-size: 16px;
         line-height: 1.2;
@@ -668,7 +684,7 @@ html.signature-seen .signature-link {
         margin: 0 0 8px;
         color: var(--text-3);
         font-family: var(--font-plex-mono), ui-monospace, monospace;
-        font-size: 12px;
+        font-size: 14px;
         letter-spacing: 0.06em;
         line-height: 1.4;
         text-transform: uppercase;
@@ -677,8 +693,8 @@ html.signature-seen .signature-link {
     .fact-value {
         margin: 0;
         color: var(--text-2);
-        font-family: var(--font-plex-mono), ui-monospace, monospace;
-        font-size: 13px;
+        font-family: var(--font-plex-sans), sans-serif;
+        font-size: 14px;
         line-height: 1.45;
     }
 }
@@ -713,18 +729,13 @@ html.signature-seen .signature-link {
 .section-arabic,
 .ledger-mark,
 .ledger-stack,
-.row-context,
-.ledger-note,
-.contact-links,
-.colophon,
-.placeholder-kicker,
-.copy-email {
+.placeholder-kicker {
     font-family: var(--font-plex-mono), ui-monospace, monospace;
 }
 
 .section-index {
     color: var(--text-3);
-    font-size: 12px;
+    font-size: 14px;
 }
 
 .section-arabic {
@@ -762,7 +773,7 @@ html.signature-seen .signature-link {
     position: relative;
     display: block;
     color: var(--text-3);
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.4;
 }
 
@@ -818,7 +829,7 @@ a.ledger-row:focus-visible .ledger-stack {
 .row-context {
     color: var(--text-3);
     font-family: var(--font-plex-sans), sans-serif;
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.4;
 }
 
@@ -833,7 +844,7 @@ a.ledger-row:focus-visible .ledger-stack {
     flex-direction: column;
     gap: 2px;
     color: var(--text-3);
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.4;
 }
 
@@ -841,7 +852,8 @@ a.ledger-row:focus-visible .ledger-stack {
     max-width: 70ch;
     margin: 16px 0 0;
     color: var(--text-3);
-    font-size: 13px;
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
     line-height: 1.5;
 }
 
@@ -892,6 +904,10 @@ a.ledger-row:focus-visible .ledger-stack {
 }
 
 .contact-email a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin-block: -4px;
     color: inherit;
     text-decoration: none;
 }
@@ -903,8 +919,14 @@ a.ledger-row:focus-visible .ledger-stack {
 }
 
 .copy-email {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin-block: -8px;
     color: var(--text-3);
-    font-size: 13px;
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
+    line-height: 1;
 }
 
 .copy-email:hover {
@@ -914,15 +936,22 @@ a.ledger-row:focus-visible .ledger-stack {
 .contact-links {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 16px 24px;
     margin: 24px 0 0;
     padding: 0;
     list-style: none;
     color: var(--text-1);
-    font-size: 13px;
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
 }
 
 .contact-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin-block: -6px;
     color: inherit;
     text-decoration: none;
 }
@@ -941,9 +970,28 @@ a.ledger-row:focus-visible .ledger-stack {
     border-top: 1px solid var(--line);
     padding-block: 24px;
     color: var(--text-3);
-    font-size: 13px;
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
     line-height: 1.5;
     margin-top: 100px;
+}
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    color: var(--text-3);
+    font-family: var(--font-plex-sans), sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    text-transform: lowercase;
+}
+
+.theme-dark,
+.theme-light {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin-block: -6px;
 }
 
 main:has(.sections) ~ .colophon {
@@ -1159,7 +1207,7 @@ main:has(.sections) ~ .colophon {
     }
 
     .section-index {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .section-arabic {
@@ -1176,7 +1224,7 @@ main:has(.sections) ~ .colophon {
 
     .ledger-mark,
     .ledger-stack {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .ledger-mark.is-empty {
@@ -1269,7 +1317,7 @@ main:has(.sections) ~ .colophon {
 
 .ledger-work .ledger-stack {
     max-width: 100%;
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.4;
 }
 
@@ -1311,10 +1359,10 @@ main:has(.sections) ~ .colophon {
         line-height: 19px;
     }
 
-    /* Longest tag at 13px mono measures 304px, so 280px still wraps. */
+    /* Longest tag at 14px mono measures 328px, so 312px clips it. */
     .ledger-work .ledger-stack {
-        flex: 0 0 312px;
-        width: 312px;
+        flex: 0 0 336px;
+        width: 336px;
         margin-inline-start: auto;
         text-align: end;
         white-space: nowrap;

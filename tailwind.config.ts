@@ -89,14 +89,14 @@ const config: Config = {
                 "body-sm": ["16px", { lineHeight: "1.55" }],
                 lede: ["21px", { lineHeight: "1.5" }],
                 "lede-sm": ["17px", { lineHeight: "1.55" }],
-                meta: ["13px", { lineHeight: "1.4" }],
-                "meta-sm": ["12px", { lineHeight: "1.4" }],
+                meta: ["14px", { lineHeight: "1.4" }],
+                "meta-sm": ["14px", { lineHeight: "1.4" }],
                 kicker: [
-                    "12px",
+                    "14px",
                     { lineHeight: "1.4", letterSpacing: "0.06em" },
                 ],
                 "kicker-sm": [
-                    "11px",
+                    "14px",
                     { lineHeight: "1.4", letterSpacing: "0.06em" },
                 ],
                 "ar-label": ["20px", { lineHeight: "1.7" }],
